@@ -6,6 +6,8 @@ I turn complex healthcare revenue-cycle and data problems into efficient workflo
 
 **[ERA denial explainer](https://github.com/SeeNeilWork/era-denial-explainer)** — A Streamlit app that reads a synthetic X12 835 remittance file and explains denials and next steps in plain English. Sample data only; not a production billing system.
 
+**[Go-live risk monitor](https://github.com/SeeNeilWork/go-live-risk-monitor)** — A daily, exception-only check for a fictional healthcare software go-live. It reads readiness data, flags what crossed a line with a reason and next step, and gives a go, go with conditions, or hold call before go/no-go. Prefect, Apprise, and Streamlit; synthetic data only.
+
 ## Other projects
 
 [kalshi-remora](https://github.com/SeeNeilWork/kalshi-remora) and [wheel-bot](https://github.com/SeeNeilWork/wheel-bot) are personal trading-automation experiments.

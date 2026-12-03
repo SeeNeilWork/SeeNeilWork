@@ -8,6 +8,8 @@ I turn complex healthcare revenue-cycle and data problems into efficient workflo
 
 **[Go-live risk monitor](https://github.com/SeeNeilWork/go-live-risk-monitor)** — A daily, exception-only check for a fictional healthcare software go-live. It reads readiness data, flags what crossed a line with a reason and next step, and gives a go, go with conditions, or hold call before go/no-go. Prefect, Apprise, and Streamlit; synthetic data only.
 
+**[Human-gated agents](https://github.com/SeeNeilWork/human-gated-agents)** — A CrewAI workflow that triages synthetic denied claims (intake, policy research with citations, a drafted appeal, and a QA check), then holds everything for a person to approve before anything leaves the outbox. Mock LLM by default; synthetic data only.
+
 ## Other projects
 
 [kalshi-remora](https://github.com/SeeNeilWork/kalshi-remora) and [wheel-bot](https://github.com/SeeNeilWork/wheel-bot) are personal trading-automation experiments.

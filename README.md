@@ -12,6 +12,8 @@ I turn complex healthcare revenue-cycle and data problems into efficient workflo
 
 **[Implementation playbook generator](https://github.com/SeeNeilWork/implementation-playbook-generator)** — A Python CLI that turns messy, synthetic go-live meeting notes into an implementation playbook. Every extracted item cites the note and lines it came from, conflicts like a moved go-live date are flagged with both sources, and gaps say "confirm with client" instead of guessing. Offline by default; synthetic data only.
 
+**[Reliability kit](https://github.com/SeeNeilWork/reliability-kit)** — A small Python library and CLI that adds a heartbeat, a watchdog and exception-only alerts to scheduled jobs, so a job that stops running, hangs or writes bad output gets flagged instead of failing silently. Demoed on a fake nightly batch job; single machine, v1.
+
 ## Other projects
 
 [kalshi-remora](https://github.com/SeeNeilWork/kalshi-remora) and [wheel-bot](https://github.com/SeeNeilWork/wheel-bot) are personal trading-automation experiments.

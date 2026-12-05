@@ -14,6 +14,8 @@ I turn complex healthcare revenue-cycle and data problems into efficient workflo
 
 **[Reliability kit](https://github.com/SeeNeilWork/reliability-kit)** — A small Python library and CLI that adds a heartbeat, a watchdog and exception-only alerts to scheduled jobs, so a job that stops running, hangs or writes bad output gets flagged instead of failing silently. Demoed on a fake nightly batch job; single machine, v1.
 
+**[IDR case workflow](https://github.com/SeeNeilWork/idr-case-workflow)** — A Python library and CLI that models how a provider group's out-of-network payment disputes move through the federal No Surprises Act independent dispute resolution process: eligibility, business-day deadlines, batching and offer packets. Synthetic data, federal process only, v1.
+
 ## Other projects
 
 [kalshi-remora](https://github.com/SeeNeilWork/kalshi-remora) and [wheel-bot](https://github.com/SeeNeilWork/wheel-bot) are personal trading-automation experiments.
